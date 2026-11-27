@@ -1,131 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>GDSC - DUT Matching Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="GDSC - DUT Matching Game 5 Rounds" />
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet prefetch"
+      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/modal.css" />
+    <link rel="stylesheet" href="./assets/css/cards.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+  </head>
 
-<head>
-  <meta charset="utf-8" />
-  <title>GDSC - DUT Matching Game</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="GDSC - DUT Matching Game 5 Rounds" />
-  <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon" />
-  <link rel="stylesheet prefetch" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700;900&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/css/modal.css" />
-  <link rel="stylesheet" href="./assets/css/cards.css" />
-  <link rel="stylesheet" href="./assets/css/style.css" />
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
-</head>
-
-<body>
-  <header class="logo-bar" id="app-logo">
-    <div class="header-left">
-      <img src="assets/img/devfest_logo.svg" alt="DevFest Logo" class="devfest-logo-img" />
-      <div class="header-pills">
-        <span class="header-pill header-pill--accent">Agentic Era</span>
-        <span class="header-pill">2026</span>
+  <body>
+    <header class="logo-bar" id="app-logo">
+      <div class="header-left">
+        <img
+          src="assets/img/devfest_logo.svg"
+          alt="DevFest Logo"
+          class="devfest-logo-img"
+        />
+        <div class="header-pills">
+          <span class="header-pill header-pill--accent">Agentic Era</span>
+          <span class="header-pill">2026</span>
+        </div>
       </div>
-    </div>
 
-    <div class="header-right">
-      <div class="co-organizer-badge">co-organizer</div>
-      <div class="co-organizer-pills">
-        <div class="gdg-pill">
-          <svg class="gdg-icon" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="6" y="18" width="22" height="8" rx="4" transform="rotate(-38 6 18)" fill="#EA4335" />
-            <rect x="11" y="16" width="22" height="8" rx="4" transform="rotate(38 11 16)" fill="#4285F4" />
-            <rect x="35" y="4" width="22" height="8" rx="4" transform="rotate(38 35 4)" fill="#34A853" />
-            <rect x="30" y="30" width="22" height="8" rx="4" transform="rotate(-38 30 30)" fill="#FBBC05" />
-          </svg>
-          <div class="gdg-text">
-            <div class="gdg-title">Google Developer Group</div>
-            <div class="gdg-subtitle">
-              <span class="gdg-accent">Cloud Da Nang</span>
+      <div class="header-right">
+        <div class="co-organizer-badge">co-organizer</div>
+        <div class="co-organizer-pills">
+          <div class="gdg-pill">
+            <svg
+              class="gdg-icon"
+              viewBox="0 0 64 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <rect
+                x="6"
+                y="18"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(-38 6 18)"
+                fill="#EA4335"
+              />
+              <rect
+                x="11"
+                y="16"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(38 11 16)"
+                fill="#4285F4"
+              />
+              <rect
+                x="35"
+                y="4"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(38 35 4)"
+                fill="#34A853"
+              />
+              <rect
+                x="30"
+                y="30"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(-38 30 30)"
+                fill="#FBBC05"
+              />
+            </svg>
+            <div class="gdg-text">
+              <div class="gdg-title">Google Developer Group</div>
+              <div class="gdg-subtitle">
+                <span class="gdg-accent">Cloud Da Nang</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gdg-pill">
+            <svg
+              class="gdg-icon"
+              viewBox="0 0 64 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <rect
+                x="6"
+                y="18"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(-38 6 18)"
+                fill="#EA4335"
+              />
+              <rect
+                x="11"
+                y="16"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(38 11 16)"
+                fill="#4285F4"
+              />
+              <rect
+                x="35"
+                y="4"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(38 35 4)"
+                fill="#34A853"
+              />
+              <rect
+                x="30"
+                y="30"
+                width="22"
+                height="8"
+                rx="4"
+                transform="rotate(-38 30 30)"
+                fill="#FBBC05"
+              />
+            </svg>
+            <div class="gdg-text">
+              <div class="gdg-title">Google Developer Group</div>
+              <div class="gdg-subtitle">
+                <span class="gdg-accent">On Campus - DUT</span>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </header>
 
-        <div class="gdg-pill">
-          <svg class="gdg-icon" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="6" y="18" width="22" height="8" rx="4" transform="rotate(-38 6 18)" fill="#EA4335" />
-            <rect x="11" y="16" width="22" height="8" rx="4" transform="rotate(38 11 16)" fill="#4285F4" />
-            <rect x="35" y="4" width="22" height="8" rx="4" transform="rotate(38 35 4)" fill="#34A853" />
-            <rect x="30" y="30" width="22" height="8" rx="4" transform="rotate(-38 30 30)" fill="#FBBC05" />
-          </svg>
-          <div class="gdg-text">
-            <div class="gdg-title">Google Developer Group</div>
-            <div class="gdg-subtitle">
-              <span class="gdg-accent">On Campus - DUT</span>
+    <!-- Modal Hộp quà Fun Fact sau mỗi Round (1 -> 4) -->
+    <div class="modal" id="funFactModal" aria-hidden="true">
+      <div class="modalContent fun-fact-content">
+        <div class="gift-burst" aria-hidden="true">
+          <div class="gift-sparkles">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <img
+            id="funFactMascot"
+            class="gift-mascot-img"
+            src="./assets/img/maco/Mascot_01.png"
+            alt="DevFest Mascot"
+          />
+          <span class="gift-box-mini">🎁</span>
+        </div>
+        <span class="round-badge" id="funFactRoundBadge"
+          >Hoàn thành Round 1/5!</span
+        >
+        <h2 class="fun-fact-title">Google &amp; GDSC Fun Fact</h2>
+        <p class="fun-fact-text" id="funFactText"></p>
+        <button class="next-round-btn" id="nextRoundBtn" type="button">
+          Tiếp tục Round sau
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Tổng kết Round 5 -->
+    <div class="modalResult" id="resultModal" aria-hidden="true">
+      <div class="modalContent result-content">
+        <div class="result-trophy" aria-hidden="true">🏆</div>
+        <div class="modalText" id="modalResultText"></div>
+        <button class="playAgain" id="playAgainBtn" type="button">
+          Play Again
+        </button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="head">
+        <h1>
+          Matching <span style="color: #4285f4">G</span
+          ><span style="color: #ea4335">a</span
+          ><span style="color: #34a853">m</span
+          ><span style="color: #fbbc05">e</span>
+        </h1>
+        <p class="subtitle">
+          Hoàn thành 5 Round thử thách trí nhớ cùng GDSC - DUT!
+        </p>
+        <div class="score-info">
+          <section class="score-panel score-panel--game">
+            <div class="score-item">
+              <span class="score-label">Round</span>
+              <span class="score-value"
+                ><span class="round-current">1</span>/5</span
+              >
             </div>
-          </div>
+
+            <div class="score-item">
+              <span class="score-label">Moves</span>
+              <span class="score-value moves">0</span>
+            </div>
+
+            <div class="score-item score-item--timer">
+              <span class="score-label">Time</span>
+              <span class="score-value timer-display">00:00.0</span>
+            </div>
+
+            <button
+              class="restart"
+              id="restartBtn"
+              type="button"
+              title="Chơi lại từ Round 1"
+              aria-label="Chơi lại từ Round 1"
+            >
+              <i class="fa fa-repeat"></i>
+            </button>
+          </section>
         </div>
       </div>
-    </div>
-  </header>
 
-  <!-- Modal Hộp quà Fun Fact sau mỗi Round (1 -> 4) -->
-  <div class="modal" id="funFactModal" aria-hidden="true">
-    <div class="modalContent fun-fact-content">
-      <div class="gift-burst" aria-hidden="true">
-        <div class="gift-sparkles">
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <img id="funFactMascot" class="gift-mascot-img" src="./assets/img/maco/Mascot_01.png" alt="DevFest Mascot" />
-        <span class="gift-box-mini">🎁</span>
-      </div>
-      <span class="round-badge" id="funFactRoundBadge">Hoàn thành Round 1/5!</span>
-      <h2 class="fun-fact-title">Google &amp; GDSC Fun Fact</h2>
-      <p class="fun-fact-text" id="funFactText"></p>
-      <button class="next-round-btn" id="nextRoundBtn" type="button">Tiếp tục Round sau</button>
-    </div>
-  </div>
-
-  <!-- Modal Tổng kết Round 5 -->
-  <div class="modalResult" id="resultModal" aria-hidden="true">
-    <div class="modalContent result-content">
-      <div class="result-trophy" aria-hidden="true">🏆</div>
-      <div class="modalText" id="modalResultText"></div>
-      <button class="playAgain" id="playAgainBtn" type="button">Play Again</button>
-    </div>
-  </div>
-
-  <div class="container">
-    <div class="head">
-      <h1>
-        Matching <span style="color: #4285f4">G</span><span style="color: #ea4335">a</span><span
-          style="color: #34a853">m</span><span style="color: #fbbc05">e</span>
-      </h1>
-      <p class="subtitle">Hoàn thành 5 Round thử thách trí nhớ cùng GDSC - DUT!</p>
-      <div class="score-info">
-        <section class="score-panel score-panel--game">
-          <div class="score-item">
-            <span class="score-label">Round</span>
-            <span class="score-value"><span class="round-current">1</span>/5</span>
-          </div>
-
-          <div class="score-item">
-            <span class="score-label">Moves</span>
-            <span class="score-value moves">0</span>
-          </div>
-
-          <div class="score-item score-item--timer">
-            <span class="score-label">Time</span>
-            <span class="score-value timer-display">00:00.0</span>
-          </div>
-
-          <button class="restart" id="restartBtn" type="button" title="Chơi lại từ Round 1"
-            aria-label="Chơi lại từ Round 1">
-            <i class="fa fa-repeat"></i>
-          </button>
-        </section>
-      </div>
+      <div class="deck" id="cardDeck"></div>
     </div>
 
-    <div class="deck" id="cardDeck"></div>
-  </div>
-
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
-  <script src="./assets/js/changeColor.js"></script>
-  <script src="./assets/js/main.js"></script>
-</body>
-
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+    <script src="./assets/js/changeColor.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
 </html>
