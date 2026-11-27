@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1620" viewBox="0 0 1620 1620">
+  <title>DevFest inspired grid background</title>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.56" stop-color="#FFFFFF"/>
+      <stop offset="0.76" stop-color="#FDFAF4"/>
+      <stop offset="1" stop-color="#FFF4DF"/>
+    </linearGradient>
+    <pattern id="grid" width="147" height="147" patternUnits="userSpaceOnUse" x="2" y="2">
+      <path d="M147 0H0V147" fill="none" stroke="#DADCE0" stroke-opacity="0.72" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="stripe" width="192" height="26" patternUnits="userSpaceOnUse" patternTransform="translate(0 1594)">
+      <path d="M-147 26L-118 0H26L-3 26ZM45 26L74 0H218L189 26Z" fill="#F9AB00"/>
+    </pattern>
+  </defs>
+  <rect width="1620" height="1620" fill="url(#paper)"/>
+  <rect width="1620" height="1620" fill="url(#grid)"/>
+  <rect y="1594" width="1620" height="26" fill="#FFF7E7"/>
+  <rect y="1594" width="1620" height="26" fill="url(#stripe)"/>
+</svg>
